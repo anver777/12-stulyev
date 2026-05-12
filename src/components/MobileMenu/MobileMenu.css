@@ -1,0 +1,33 @@
+.mobile-menu{
+  position:fixed;
+  top:0;
+  right:-100%;
+  width:300px;
+  height:100vh;
+  background:#07150f;
+  z-index:2000;
+
+  display:flex;
+  flex-direction:column;
+  padding:120px 40px;
+  gap:30px;
+
+  transition:0.4s;
+}
+
+.mobile-menu.active{
+  right:0;
+}
+
+.mobile-menu a{
+  font-size:24px;
+}
+
+.mobile-call{
+  background:#d4af37;
+  color:black !important;
+  padding:15px;
+  border-radius:10px;
+  text-align:center;
+  margin-top:30px;
+}
