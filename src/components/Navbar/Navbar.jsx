@@ -1,5 +1,4 @@
 import './Navbar.css'
-import logo from '../../assets/images/logo/logo.png'
 
 import { FaPhoneAlt } from 'react-icons/fa'
 import { HiMenuAlt3 } from 'react-icons/hi'
@@ -19,7 +18,9 @@ const Navbar = () => {
 
         <div className="container navbar-container">
 
-          <img src={logo} alt="" className="logo"/>
+          <h2 className="logo-text">
+            12 СТУЛЬЕВ
+          </h2>
 
           <nav>
             <a href="#">Главная</a>
@@ -48,7 +49,7 @@ const Navbar = () => {
 
       </header>
 
-      <MobileMenu isOpen={isOpen} />
+      <MobileMenu isOpen={isOpen}/>
 
     </>
   )

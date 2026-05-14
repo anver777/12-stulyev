@@ -3,9 +3,9 @@ import './Gallery.css'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import 'swiper/css'
 
-import food1 from '../../assets/images/menu/khinkali.jpg'
+import food1 from '../../assets/images/menu/khachapuri.jpg'
 import food2 from '../../assets/images/menu/khachapuri.jpg'
-import food3 from '../../assets/images/menu/bbq.jpg'
+import food3 from '../../assets/images/menu/khachapuri.jpg'
 
 const Gallery = () => {
 
