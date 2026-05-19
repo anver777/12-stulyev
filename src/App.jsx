@@ -27,13 +27,13 @@ function App() {
         <Home />
       }
 
-      <div className="mobile-sticky-call">
+      {/* <div className="mobile-sticky-call">
 
         <a href="tel:+79670211100">
           Забронировать столик
         </a>
 
-      </div>
+      </div> */}
 
     </>
 

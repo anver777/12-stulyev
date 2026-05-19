@@ -7,6 +7,7 @@ import Contacts from '../components/Contacts/Contacts'
 import Footer from '../components/Footer/Footer'
 import Gallery from '../components/Gallery/Gallery'
 import FullMenu from '../components/FullMenu/FullMenu'
+import BottomNav from '../components/BottomNav/BottomNav'
 
 const Home = () => {
   return (
@@ -20,6 +21,8 @@ const Home = () => {
       <Footer />
       <Gallery />
       <FullMenu />
+
+      <BottomNav />
     </>
   )
 }
