@@ -36,7 +36,7 @@ const Contacts = () => {
           <div className="map-box">
 
             <iframe
-              src="https://yandex.ru/map-widget/v1/?um=constructor%3Aexample"
+              src="https://yandex.ru/map-widget/v1/org/12_stulyev/48647954780/?ll=39.533095%2C55.574075&z=15"
               width="100%"
               height="450"
               frameBorder="0"
@@ -44,12 +44,7 @@ const Contacts = () => {
 
             <div className="map-box">
 
-            <iframe
-              src="https://widgets.2gis.com/widget"
-              width="100%"
-              height="450"
-              frameBorder="0"
-            ></iframe>
+            
 
           </div>
 
